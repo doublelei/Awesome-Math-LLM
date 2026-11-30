@@ -98,6 +98,7 @@ A curated list of resources dedicated to Large Language Models (LLMs) for mathem
 
 * **UPFT:** "The First Few Tokens Are All You Need: An Efficient and Effective Unsupervised Prefix Fine-Tuning Method for Reasoning Models" ([Paper](https://arxiv.org/abs/2503.02875)) ([Code](https://github.com/1KE-JI/UPFT)) - *(March 2025)*
 * **ArithmAttack:** "ArithmAttack: Evaluating Robustness of LLMs to Noisy Context in Math Problem Solving" ([Paper](https://arxiv.org/abs/2501.08203)) - *(January 2025)*
+* **Adversarial MWP Generation:** "Adversarial Math Word Problem Generation" ([Paper](https://aclanthology.org/2024.findings-emnlp.292/)) ([Code](https://github.com/ruoyuxie/adversarial_mwps_generation)) - *(Findings of EMNLP 2024; February 2024)*
 * **MetaMath:** "MetaMath: Bootstrap Your Own Mathematical Questions for Large Language Models" ([Paper](https://arxiv.org/abs/2309.12284)) ([Code](https://github.com/meta-math/MetaMath)) - *(September 2023)*
 * **WizardMath:** "WizardMath: Empowering Mathematical Reasoning for Large Language Models via Reinforced Evol-Instruct" ([Paper](https://arxiv.org/abs/2308.09583)) ([HF Models](https://huggingface.co/WizardLM/WizardMath-70B-V1.0)) - *(August 2023)*
 * "Let's Verify Step by Step" ([Paper](https://arxiv.org/abs/2305.20050)) - *(May 2023)*
